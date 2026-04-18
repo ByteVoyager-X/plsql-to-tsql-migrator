@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Data & output (large / generated)
+output/
+.tmp/
+data/chroma_store/
+*.db
+
+# Generated ANTLR4 files (regenerate with setup_grammar.sh)
+core/parser/grammar/PlSqlLexer.py
+core/parser/grammar/PlSqlParser.py
+core/parser/grammar/PlSqlParserListener.py
+core/parser/grammar/PlSqlParserVisitor.py
+core/parser/grammar/*.interp
+core/parser/grammar/*.tokens
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/

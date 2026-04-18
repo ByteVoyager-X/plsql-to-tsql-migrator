@@ -1,0 +1,17 @@
+source_schema,source_table,source_column,target_schema,target_table,target_column,target_type,notes
+HR,EMPLOYEES,EMPLOYEE_ID,dbo,employees,employee_id,INT,was NUMBER
+HR,EMPLOYEES,FIRST_NAME,dbo,employees,first_name,NVARCHAR(50),
+HR,EMPLOYEES,LAST_NAME,dbo,employees,last_name,NVARCHAR(50),
+HR,EMPLOYEES,SALARY,dbo,employees,salary,DECIMAL,
+HR,EMPLOYEES,HIRE_DATE,dbo,employees,hire_date,DATE,Oracle DATE includes time
+HR,EMPLOYEES,DEPARTMENT_ID,dbo,employees,department_id,INT,
+HR,EMPLOYEES,LAST_MODIFIED,dbo,employees,last_modified,DATETIME2,
+HR,DEPARTMENTS,DEPARTMENT_ID,dbo,departments,department_id,INT,
+HR,DEPARTMENTS,DEPARTMENT_NAME,dbo,departments,department_name,NVARCHAR(100),
+HR,DEPARTMENTS,PARENT_ID,dbo,departments,parent_id,INT,
+HR,SALARY_AUDIT,EMPLOYEE_ID,dbo,salary_audit,employee_id,INT,
+HR,SALARY_AUDIT,OLD_SALARY,dbo,salary_audit,old_salary,DECIMAL,
+HR,SALARY_AUDIT,NEW_SALARY,dbo,salary_audit,new_salary,DECIMAL,
+HR,SALARY_AUDIT,ADJUSTMENT_REASON,dbo,salary_audit,adjustment_reason,NVARCHAR(500),
+HR,SALARY_AUDIT,ADJUSTED_BY,dbo,salary_audit,adjusted_by,NVARCHAR(100),
+HR,SALARY_AUDIT,ADJUSTED_DATE,dbo,salary_audit,adjusted_date,DATETIME2,

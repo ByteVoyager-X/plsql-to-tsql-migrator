@@ -1,0 +1,35 @@
+# ── Core runtime ──────────────────────────────────────────────────────────────
+antlr4-python3-runtime==4.13.2
+pandas>=2.0.0
+openpyxl>=3.1.0          # Excel (.xlsx) support for schema mapping
+networkx>=3.2             # Dependency graph + topological sort
+
+# ── CLI & output ──────────────────────────────────────────────────────────────
+click>=8.1.7
+rich>=13.7.0
+Jinja2>=3.1.4
+
+# ── Validation ────────────────────────────────────────────────────────────────
+sqlfluff>=3.0.0
+pyodbc>=5.0.0             # SQL Server Express connection (optional)
+
+# ── LLM (local, free via Ollama) ─────────────────────────────────────────────
+requests>=2.31.0          # Ollama HTTP client
+
+# ── Vector store for few-shot retrieval ──────────────────────────────────────
+chromadb>=0.5.0
+sentence-transformers>=3.0.0   # all-MiniLM-L6-v2 (~80MB, fully local)
+
+# ── State tracking ────────────────────────────────────────────────────────────
+# sqlite3 is in Python stdlib — no extra package needed
+
+# ── Git ingestion ─────────────────────────────────────────────────────────────
+GitPython>=3.1.40
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=8.2.0
+pytest-cov>=5.0.0
